@@ -161,4 +161,19 @@ export const projects: Project[] = [
 		image: "/manager-mcp-cover.png",
 		imageAlt: "manager-mcp cover image showing MCP server configuration",
 	},
+	{
+		title: "Log Viewer - Log Tailing for the Orca Editor",
+		cover:
+			"Open source Orca plugin that tails local and SSH log files in the sidebar, with level colours, find, saved watches and line-range copy.",
+		details: [
+			"Orca plugin that tails local and SSH log files in the sidebar, with level and ANSI colours, find, saved watches and line-range copy.",
+			"Features: Local files, SSH tail, Find, Copy lines.",
+		],
+		techStack: ["TypeScript", "esbuild", "Vitest", "MIT licence"],
+		link: "https://github.com/flumpiey/log-viewer-for-orca",
+		linkLabel: "View on GitHub",
+		image: "/log-viewer-cover.png",
+		imageAlt:
+			"Log Viewer cover: Tail local and SSH log files in the Orca sidebar",
+	},
 ];
