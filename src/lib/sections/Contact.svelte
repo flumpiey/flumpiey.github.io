@@ -51,7 +51,7 @@
 				</a>
 			</li>
 			<li>
-				<a class={row} href="/250000 Professional - Dru Connold - CV.pdf" download>
+				<a class={row} href="/Dru-Connold-CV.pdf" download>
 					<DownloadIcon className="h-4 w-4" />
 					Download CV
 					<ArrowIcon className="ml-auto h-4 w-4" />

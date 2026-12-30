@@ -46,11 +46,11 @@ export const projects: Project[] = [
 		image: "/EngagementFit.jpeg",
 	},
 	{
-		title: "Exclusive Books – Shopify Integration & Automation",
+		title: "Major South African Book Retailer: Shopify Sync",
 		cover:
-			"Shopify integration for 6M+ products, real-time sync with MySQL, GraphQL APIs, and automation for vouchers and pickup points.",
+			"Shopify sync for 6M+ products, with live stock updates from MySQL and automated vouchers and pickup points.",
 		overview:
-			"Exclusive Books needed a robust integration between their Shopify store and legacy MySQL systems.",
+			"A major South African book retailer needed its Shopify store to match the stock in its own MySQL system.",
 		problem:
 			"REST APIs updated products one by one, hitting rate limits. Stock sync took weeks, leaving inventory outdated and unreliable.",
 		solution: [
@@ -60,7 +60,7 @@ export const projects: Project[] = [
 			"Stabilized the project after rescuing it from a failing previous developer.",
 		],
 		impact:
-			"Stock sync dropped from weeks to hours. Customers and staff gained accurate inventory visibility across millions of products.",
+			"The full stock sync dropped from weeks to hours, and shoppers see accurate stock for 6M+ products.",
 		techStack: [
 			"Shopify",
 			"GraphQL",
@@ -69,8 +69,9 @@ export const projects: Project[] = [
 			"Maxwell Daemon",
 			"Node.js",
 		],
-		link: "https://exclusivebooks.co.za",
-		image: "/ExclusiveBooks.png",
+		nda: true,
+		image: "/book-retailer.svg",
+		imageAlt: "Diagram of the Shopify sync: MySQL to Pub/Sub to Shopify",
 	},
 	{
 		title: "DANSA – Dive Insurance Membership Website",

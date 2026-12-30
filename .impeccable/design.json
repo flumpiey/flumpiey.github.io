@@ -393,7 +393,7 @@
 			"kind": "custom",
 			"refersTo": "stats",
 			"description": "lime band with three ruled stat columns.",
-			"html": "<dl class=\"ds-stats\"><div><dt>Years of experience</dt><dd>10+</dd></div><div><dt>Products synced for Exclusive Books</dt><dd>6M+</dd></div><div><dt>Stores covered by that automation</dt><dd>40+</dd></div></dl>",
+			"html": "<dl class=\"ds-stats\"><div><dt>Years of experience</dt><dd>10+</dd></div><div><dt>Products synced for a major South African book retailer</dt><dd>6M+</dd></div><div><dt>Stores covered by that automation</dt><dd>40+</dd></div></dl>",
 			"css": ".ds-stats{display:grid;grid-template-columns:repeat(3,1fr);margin:0;background:var(--color-red-solid,#F2FF26);color:var(--color-on-red,#06004F);font-family:var(--font-sans, 'Archivo Variable', sans-serif)}.ds-stats div{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:1rem;padding:2.5rem 1.5rem;border-left:1px solid rgb(246 241 232 / 0.4)}.ds-stats div:first-child{border-left:0}.ds-stats dd{margin:0;font-size:4rem;font-weight:900;font-stretch:62%;line-height:0.85;letter-spacing:-0.03em;font-variant-numeric:tabular-nums}.ds-stats dt{font-size:0.875rem;font-weight:700;letter-spacing:0.02em;text-transform:uppercase}"
 		},
 		{

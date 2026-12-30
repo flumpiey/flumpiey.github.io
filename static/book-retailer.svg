@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1376" height="768" viewBox="0 0 1376 768" font-family="Inter, Arial, sans-serif">
+<title>Diagram of the Shopify sync: MySQL to Pub/Sub to Shopify</title>
+<rect width="1376" height="768" fill="#06004f"/>
+<text x="160" y="84" font-size="22" font-weight="600" fill="#cccce0">Major South African book retailer, how it works</text>
+<text x="160" y="156" font-size="60" font-weight="900" fill="#f5f0e8">Shopify sync for 6M+ products</text>
+<rect x="160" y="200" width="304" height="136" fill="none" stroke="#cccce0" stroke-width="2"/>
+<text x="182" y="242" font-size="30" font-weight="700" fill="#f5f0e8">MySQL</text>
+<text x="182" y="278" font-size="23" fill="#f5f0e8">The retailer keeps</text>
+<text x="182" y="308" font-size="23" fill="#f5f0e8">stock in its system</text>
+<path d="M478 268h36m-14 -12l14 12l-14 12" fill="none" stroke="#f2ff26" stroke-width="5"/>
+<rect x="536" y="200" width="304" height="136" fill="none" stroke="#cccce0" stroke-width="2"/>
+<text x="558" y="242" font-size="30" font-weight="700" fill="#f5f0e8">Pub/Sub</text>
+<text x="558" y="278" font-size="23" fill="#f5f0e8">Maxwell streams</text>
+<text x="558" y="308" font-size="23" fill="#f5f0e8">each stock change</text>
+<path d="M854 268h36m-14 -12l14 12l-14 12" fill="none" stroke="#f2ff26" stroke-width="5"/>
+<rect x="912" y="200" width="304" height="136" fill="#f2ff26" stroke="#f2ff26" stroke-width="2"/>
+<text x="934" y="242" font-size="30" font-weight="700" fill="#06004f">Shopify</text>
+<text x="934" y="278" font-size="23" fill="#06004f">GraphQL bulk</text>
+<text x="934" y="308" font-size="23" fill="#06004f">updates the store</text>
+<rect x="160" y="364" width="516" height="106" fill="none" stroke="#cccce0" stroke-width="2"/>
+<text x="182" y="406" font-size="30" font-weight="700" fill="#f5f0e8">Vouchers</text>
+<text x="182" y="442" font-size="23" fill="#f5f0e8">Created automatically</text>
+<rect x="700" y="364" width="516" height="106" fill="none" stroke="#cccce0" stroke-width="2"/>
+<text x="722" y="406" font-size="30" font-weight="700" fill="#f5f0e8">Pickup points</text>
+<text x="722" y="442" font-size="23" fill="#f5f0e8">Assigned for 40+ stores</text>
+<text x="160" y="582" font-size="58" font-weight="900" fill="#f2ff26">6M+</text><text x="160" y="618" font-size="22" fill="#cccce0">products</text>
+<text x="460" y="582" font-size="58" font-weight="900" fill="#f2ff26">Weeks to hours</text><text x="460" y="618" font-size="22" fill="#cccce0">for a full sync</text>
+<rect y="672" width="1376" height="96" fill="#f2ff26"/>
+<text x="160" y="730" font-size="28" font-weight="700" fill="#06004f">Node.js, GraphQL, MySQL, Google Pub/Sub, Shopify</text>
+</svg>

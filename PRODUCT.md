@@ -19,7 +19,7 @@ A single-page portfolio for Dru Connold, Full-Stack Developer and founder of Mal
 
 ## Positioning
 
-Project rescue: Dru takes unstable or failed builds to production quality. The current examples are EngagementFit and Exclusive Books.
+Project rescue: Dru takes unstable or failed builds to production quality. The current examples are EngagementFit and a major South African book retailer.
 
 ## Operating Context
 
@@ -38,8 +38,8 @@ Project rescue: Dru takes unstable or failed builds to production quality. The c
 
 ## Evidence on Hand
 
-- CV: `static/250000 Professional - Dru Connold - CV.pdf`.
-- Project write-ups in `src/routes/+page.svelte`: EngagementFit, DANSA, Exclusive Books, FinnPont, SmartBiii, manager-mcp.
+- CV: `static/Dru-Connold-CV.pdf`.
+- Project write-ups in `src/routes/+page.svelte`: EngagementFit, DANSA, a major South African book retailer, FinnPont, SmartBiii, manager-mcp.
 - Project images and the portrait in `static/`.
 - Public source code: `https://github.com/flumpiey/manager-mcp`.
 - The site copy contains no testimonials. Do not create any.
