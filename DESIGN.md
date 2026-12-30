@@ -223,7 +223,7 @@ Every corner is square (0px). Buttons, cards, the dialog and image frames are re
 - **Background:** Paper, with Surface behind the image while it loads.
 - **Border:** the 1px rule gap of the grid.
 - **Internal Padding:** 24px to 32px for the two rescue projects, 20px for the others.
-- **Behaviour:** the two rescues span half the 12-column grid; the other four span a quarter from 1280px. On hover-capable screens the screenshot is grayscale until hover or focus.
+- **Behaviour:** the two rescues span half the 12-column grid; the other six span a third from 1280px. On hover-capable screens the screenshot is grayscale until hover or focus.
 
 ### Navigation
 

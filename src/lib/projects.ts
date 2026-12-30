@@ -162,7 +162,7 @@ export const projects: Project[] = [
 		imageAlt: "manager-mcp cover image showing MCP server configuration",
 	},
 	{
-		title: "Log Viewer - Log Tailing for the Orca Editor",
+		title: "Log Viewer: Log Tailing for the Orca Editor",
 		cover:
 			"Open source Orca plugin that tails local and SSH log files in the sidebar, with level colours, find, saved watches and line-range copy.",
 		details: [
@@ -175,5 +175,19 @@ export const projects: Project[] = [
 		image: "/log-viewer-cover.png",
 		imageAlt:
 			"Log Viewer cover: Tail local and SSH log files in the Orca sidebar",
+	},
+	{
+		title: "Nx Runner: Nx Targets in the Orca Sidebar",
+		cover:
+			"Open source Orca plugin that runs Nx targets, many projects or only the affected ones from the sidebar.",
+		details: [
+			"Orca plugin that runs Nx targets from the sidebar, each in its own terminal, with run-many, affected, generators with a dry run first and the project graph.",
+			"Features: Run targets, Run-many, Affected, Generators, Project graph.",
+		],
+		techStack: ["TypeScript", "Nx", "Orca plugin", "MIT licence"],
+		link: "https://github.com/flumpiey/nx-runner-for-orca",
+		linkLabel: "View on GitHub",
+		image: "/nx-runner-cover.png",
+		imageAlt: "Nx Runner cover: Nx Targets in the Orca Sidebar",
 	},
 ];

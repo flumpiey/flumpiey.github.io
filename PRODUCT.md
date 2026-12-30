@@ -39,9 +39,9 @@ Project rescue: Dru takes unstable or failed builds to production quality. The c
 ## Evidence on Hand
 
 - CV: `static/Dru-Connold-CV.pdf`.
-- Project write-ups in `src/routes/+page.svelte`: ResidencyWorks, EngagementFit, DANSA, a major South African book retailer, SmartBiii, manager-mcp.
+- Project write-ups in `src/routes/+page.svelte`: ResidencyWorks, EngagementFit, DANSA, a major South African book retailer, SmartBiii, manager-mcp, Log Viewer, Nx Runner.
 - Project images and the portrait in `static/`.
-- Public source code: `https://github.com/flumpiey/manager-mcp`.
+- Public source code: `https://github.com/flumpiey/manager-mcp`, `https://github.com/flumpiey/log-viewer-for-orca`, `https://github.com/flumpiey/nx-runner-for-orca`.
 - The site copy contains no testimonials. Do not create any.
 
 ## Product Principles
