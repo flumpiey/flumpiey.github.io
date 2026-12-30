@@ -35,7 +35,7 @@ export const projects: Project[] = [
 		imageAlt: "Diagram of the interview drills: drill, answer, evaluation",
 	},
 	{
-		title: "EngagementFit - Corporate Wellness Platform",
+		title: "EngagementFit: Corporate Wellness Platform",
 		cover:
 			"Corporate wellness platform rescue and rebuild, migrated to CodeIgniter 4 with new UI, dashboards, subscriptions, and reporting.",
 		overview:
@@ -138,7 +138,7 @@ export const projects: Project[] = [
 		link: "https://smartbiii.com",
 	},
 	{
-		title: "manager-mcp - AI Access to Self-Hosted Accounting",
+		title: "manager-mcp: AI Access to Self-Hosted Accounting",
 		cover:
 			"Open source MCP server exposing a Manager.io accounting instance to AI assistants, read-only by default with per-domain write permissions.",
 		details: [
