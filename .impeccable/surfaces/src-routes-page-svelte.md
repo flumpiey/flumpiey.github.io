@@ -60,7 +60,7 @@ Class `.dark` on `<html>`. An inline script in app.html sets it before first pai
 
 ## Content truth
 
-- Keep all existing copy and all six projects. Order: EngagementFit, a major South African book retailer (the rescues), then DANSA, SmartBiii, FinnPont, manager-mcp.
+- Keep all existing copy and all six projects. Order: ResidencyWorks, EngagementFit, a major South African book retailer (the rescues), then DANSA, SmartBiii, manager-mcp.
 - Stats, only these: "10+" years of experience; "6M+" products synced for a major South African book retailer; "40+" stores covered by that automation.
 - Skills section: the existing Core Skills list as ruled rows (it is the services view), then Languages & Frameworks.
 - Contact heading: "Have a build that needs rescue?" Links: email, Telegram, LinkedIn, GitHub, CV, each with a visible label. Email and Telegram stay obfuscated (use the existing components; never write the address or handle in markup).

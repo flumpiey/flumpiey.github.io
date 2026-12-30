@@ -15,7 +15,7 @@ Two primary audiences, with equal priority:
 
 ## Product Purpose
 
-A single-page portfolio for Dru Connold, Full-Stack Developer and founder of Malva Dev, in Johannesburg, South Africa. Success is a visitor who judges the fit and then makes contact or downloads the CV.
+A single-page portfolio for Dru Connold, Full-Stack and AI Engineer and founder of Malva Dev, in Johannesburg, South Africa. Success is a visitor who judges the fit and then makes contact or downloads the CV.
 
 ## Positioning
 
