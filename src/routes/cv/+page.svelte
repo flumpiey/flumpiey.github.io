@@ -8,15 +8,14 @@
 
 	// PurpleCube AI appears on the CV only: the website has no screenshot for it.
 	const purpleCube: Project = {
-		title: "PurpleCube AI – Unified Data Orchestration Platform",
+		title: "PurpleCube AI: Website, App UI and CMS",
 		cover:
-			"Designed and maintained a cloud-native platform that streamlines enterprise data operations. Delivered a full front-end redesign with GSAP animations, integrated Sanity CMS for structured content management, optimized backend performance, and deployed scalable workflows on AWS and Vercel.",
-		impact: "Improved usability, scalability, and content management efficiency for large enterprise teams.",
-		techStack: ["Next.js", "Laravel", "Sanity CMS", "AWS", "Vercel", "Zoho"],
+			"I redesigned and rebuilt the website, app UI and Sanity CMS for a data company in Dubai, with GSAP animations.",
+		techStack: ["Next.js", "Laravel", "Sanity CMS", "Vercel", "Zoho"],
 		link: "https://purplecube.ai",
 	};
-	// After the third project (DANSA), as on the previous CV.
-	const cvProjects: Project[] = [...projects.slice(0, 3), purpleCube, ...projects.slice(3)];
+	// After the fourth project (DANSA), as on the previous CV.
+	const cvProjects: Project[] = [...projects.slice(0, 4), purpleCube, ...projects.slice(4)];
 
 	let phone: string = $state("");
 	let email: string = $state("");
@@ -30,10 +29,6 @@
 
 	const bare = (url: string): string => url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
 </script>
-
-<svelte:head>
-	<title>Dru Connold – CV</title>
-</svelte:head>
 
 <div class="bg-surface py-6 sm:py-10 print:bg-transparent print:py-0">
 	<div class="cv-toolbar mx-auto flex flex-wrap gap-3 px-(--gutter) pb-6 print:hidden">
@@ -52,8 +47,8 @@
 					<span class="block">Dru</span>
 					<span class="block"><span class="inline-block bg-mark px-[0.04em]">Connold.</span></span>
 				</h1>
-				<p class="type-ui mt-4">Full-Stack Developer & Founder of Malva Dev</p>
-				<p class="type-ui mt-1 text-ink-muted">Randburg, Gauteng, South Africa</p>
+				<p class="type-ui mt-4">Full-Stack and AI Engineer & Founder of Malva Dev</p>
+				<p class="type-ui mt-1 text-ink-muted">Johannesburg, South Africa</p>
 			</div>
 			<address class="bg-red-solid p-4 text-sm leading-relaxed text-on-red not-italic">
 				<dl class="grid grid-cols-[auto_1fr] gap-x-3 gap-y-0.5 [&_dt]:font-bold [&_dd]:wrap-anywhere">

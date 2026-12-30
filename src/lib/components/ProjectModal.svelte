@@ -88,8 +88,10 @@
 							<h3>Overview</h3>
 							<p>{project.overview}</p>
 
-							<h3>Problem</h3>
-							<p>{project.problem}</p>
+							{#if project.problem}
+								<h3>Problem</h3>
+								<p>{project.problem}</p>
+							{/if}
 
 							<h3>Solution</h3>
 							<ul>

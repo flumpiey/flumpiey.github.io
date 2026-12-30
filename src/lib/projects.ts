@@ -18,7 +18,24 @@ export interface Project {
 /** Rescues first, then the rest, as the brief orders them. */
 export const projects: Project[] = [
 	{
-		title: "EngagementFit - Corporate Wellness Platform",
+		title: "ResidencyWorks: AI Interview-Prep MVP",
+		cover:
+			"AI interview practice for medical residency candidates, built in one week with Next.js, Supabase, Stripe and the Claude API.",
+		overview:
+			"ResidencyWorks wanted an interview-prep product for medical residency candidates in the US.",
+		solution: [
+			"Built the MVP in one week as the only engineer.",
+			"Used the Claude API to generate interview drills and evaluate the answers, with OpenAI as backup.",
+			"Added payments and subscriptions with Stripe.",
+		],
+		impact:
+			"The client rated the work 5.0 on Upwork and hired me for two more contracts.",
+		techStack: ["Next.js", "TypeScript", "Supabase", "Claude API", "Stripe"],
+		image: "/residencyworks.svg",
+		imageAlt: "Diagram of the interview drills: drill, answer, evaluation",
+	},
+	{
+		title: "EngagementFit: Corporate Wellness Platform",
 		cover:
 			"Corporate wellness platform rescue and rebuild, migrated to CodeIgniter 4 with new UI, dashboards, subscriptions, and reporting.",
 		overview:
@@ -74,7 +91,7 @@ export const projects: Project[] = [
 		imageAlt: "Diagram of the Shopify sync: MySQL to Pub/Sub to Shopify",
 	},
 	{
-		title: "DANSA – Dive Insurance Membership Website",
+		title: "DANSA: Dive Insurance Membership Website",
 		cover:
 			"Membership platform for divers and families with automated Netcash payments, upgrades, and family coverage rules.",
 		overview:
@@ -88,13 +105,13 @@ export const projects: Project[] = [
 			"Automated billing, renewals, and upgrades.",
 		],
 		impact:
-			"Thousands of active members now manage memberships seamlessly. Automated payments reduced admin work, while flexible logic improved customer satisfaction.",
+			"4,800+ active members now manage memberships seamlessly. Automated payments reduced admin work, while flexible logic improved customer satisfaction.",
 		techStack: ["Angular", "Vendure (NestJS)", "GraphQL", "Netcash API"],
 		link: "https://dansa.org",
 		image: "/Dansa.png",
 	},
 	{
-		title: "SmartBiii – Social Shopping & Collaboration Platform",
+		title: "SmartBiii: Social Shopping & Collaboration Platform",
 		cover:
 			"Social media-inspired shopping platform that lets users crowdsource deals, share lists, and plan shopping collaboratively.",
 		overview:
@@ -121,34 +138,15 @@ export const projects: Project[] = [
 		link: "https://smartbiii.com",
 	},
 	{
-		title: "FinnPont – SEO Optimization",
-		cover:
-			"SEO audit and optimization to improve PageSpeed, metadata, and structured data for stronger search rankings.",
-		overview:
-			"FinnPont wanted to strengthen digital visibility and speed up its website performance.",
-		problem:
-			"The site suffered from slow load speeds, incomplete metadata, and weak technical SEO.",
-		solution: [
-			"PageSpeed optimization.",
-			"Structured data for rich search results.",
-			"Metadata fixes and keyword-targeted adjustments.",
-		],
-		impact:
-			"Even with partial rollout, the site gained faster performance, improved rankings, and better user engagement.",
-		techStack: ["Next.js", "SEO Tooling", "PageSpeed"],
-		link: "https://finnpont.com",
-		image: "/Finnpont.png",
-	},
-	{
-		title: "manager-mcp - AI Access to Self-Hosted Accounting",
+		title: "manager-mcp: AI Access to Self-Hosted Accounting",
 		cover:
 			"Open source MCP server exposing a Manager.io accounting instance to AI assistants, read-only by default with per-domain write permissions.",
 		details: [
 			"Manager.io is free self-hosted accounting software with an HTTP API. Before this, no MCP server existed for it. The only prior AI integration was a single-author Bash CLI.",
-			"The API exposes roughly 650 paths, and the interesting work was deciding what not to expose. Auto-generation would have produced 650 tools, flooding the model's context window and degrading tool selection on every session. I shipped about ten hand-picked tools: resource discovery, six searchable collections, and seven report shortcuts for aged receivables, aged payables, bank balances, trial balance, profit and loss, balance sheet and tax summary.",
+			"The API exposes roughly 650 paths, and the interesting work was deciding what not to expose. Auto-generation would have produced 650 tools, flooding the model's context window and degrading tool selection on every session. I shipped a small set of hand-picked tools: resource discovery, six searchable collections, and seven report shortcuts for aged receivables, aged payables, bank balances, trial balance, profit and loss, balance sheet and tax summary.",
 			"A single write flag is the wrong shape for accounting, because drafting a quote and deleting a posted invoice carry entirely different risk. Permissions split by domain and by verb across 23 resource types in 9 domains, so create and edit never imply delete. Underneath that sits a denylist no configuration unlocks: access tokens, all chart of accounts and control account forms, tax codes, currencies, exchange rates, starting balances, bank reconciliations. An agent that can mint its own tokens escapes the permission model entirely, so that path is closed by construction, enforced in the HTTP client layer rather than at the tool layer.",
 			"The upstream OpenAPI document ships with an empty schemas block, so write payload shapes were undocumented. The first release shipped reads only, with writes rolled out one domain at a time and each shape verified against a test business. The constraint set the roadmap.",
-			"52 tests across 7 files, all mocked with respx, so the suite runs without a live instance. CI runs ruff and pytest on Python 3.10 and 3.12. Built with GitHub Spec Kit, with the spec, plan, tasks and checklists committed under specs/.",
+			"202 tests. respx mocks each HTTP call, so the suite runs without a live instance. CI runs ruff and pytest on Python 3.10 and 3.12. Built with GitHub Spec Kit, with the spec, plan, tasks and checklists committed under specs/.",
 		],
 		techStack: [
 			"Python 3.10+",

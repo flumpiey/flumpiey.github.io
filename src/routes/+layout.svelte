@@ -6,6 +6,7 @@
 	import ArrowIcon from "#lib/icons/ArrowIcon.svelte";
 	import CloseIcon from "#lib/icons/CloseIcon.svelte";
 	import MenuIcon from "#lib/icons/MenuIcon.svelte";
+	import { page } from "$app/state";
 
 	let { children }: { children: Snippet } = $props();
 
@@ -35,6 +36,11 @@
 </script>
 
 <svelte:window onkeydown={onWindowKeydown} />
+
+<!-- The only title: a page-level one stays in the tab after client-side navigation away. -->
+<svelte:head>
+	<title>{page.route.id === "/cv" ? "Dru Connold: CV" : "Dru Connold: Full-Stack and AI Engineer"}</title>
+</svelte:head>
 
 <header class="fixed inset-x-0 top-0 z-40 border-b border-rule bg-paper text-ink print:hidden">
 	<div class="page-container flex h-(--header-height) items-center justify-between gap-6">

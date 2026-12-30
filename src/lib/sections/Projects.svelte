@@ -8,10 +8,10 @@
 	// Intrinsic sizes of the files in static/, so the browser reserves space before load.
 	const imageSizes: Record<string, [number, number]> = {
 		"/EngagementFit.jpeg": [1694, 889],
+		"/residencyworks.svg": [1376, 768],
 		"/book-retailer.svg": [1376, 768],
 		"/Dansa.png": [1825, 958],
 		"/SmartBiii.png": [1825, 958],
-		"/Finnpont.png": [1825, 958],
 		"/manager-mcp-cover.png": [1376, 768],
 	};
 </script>
@@ -57,7 +57,7 @@
 							<a class="button-secondary" href={p.link} target="_blank" rel="noreferrer"
 								>{p.linkLabel ?? "Visit site"}</a
 							>
-						{:else}
+						{:else if p.nda}
 							<button type="button" class="button-secondary" disabled>Under NDA</button>
 						{/if}
 					</div>
