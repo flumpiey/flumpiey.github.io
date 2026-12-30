@@ -15,7 +15,7 @@ Two primary audiences, with equal priority:
 
 ## Product Purpose
 
-A single-page portfolio for Dru Connold, Full-Stack Developer and founder of Malva Dev, in Randburg, Gauteng, South Africa. Success is a visitor who judges the fit and then makes contact or downloads the CV.
+A single-page portfolio for Dru Connold, Full-Stack Developer and founder of Malva Dev, in Johannesburg, South Africa. Success is a visitor who judges the fit and then makes contact or downloads the CV.
 
 ## Positioning
 
@@ -39,7 +39,7 @@ Project rescue: Dru takes unstable or failed builds to production quality. The c
 ## Evidence on Hand
 
 - CV: `static/Dru-Connold-CV.pdf`.
-- Project write-ups in `src/routes/+page.svelte`: EngagementFit, DANSA, a major South African book retailer, FinnPont, SmartBiii, manager-mcp.
+- Project write-ups in `src/routes/+page.svelte`: ResidencyWorks, EngagementFit, DANSA, a major South African book retailer, SmartBiii, manager-mcp.
 - Project images and the portrait in `static/`.
 - Public source code: `https://github.com/flumpiey/manager-mcp`.
 - The site copy contains no testimonials. Do not create any.

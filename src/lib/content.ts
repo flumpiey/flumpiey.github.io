@@ -67,8 +67,8 @@ export const languages: Row[] = [
 
 export const roles: Role[] = [
 	{
-		title: "MalvaDev – Business Owner",
-		meta: "June 2023 – Present | Randburg, Gauteng, South Africa",
+		title: "Malva Dev: Founder and Lead Engineer",
+		meta: "June 2023 – Present | Johannesburg, South Africa",
 		duties: [
 			"Delivering full-stack development services for international and South African clients.",
 			"Built and maintained scalable platforms (Next.js, Django, Angular, Vendure).",
@@ -93,6 +93,7 @@ export const roles: Role[] = [
 			"Progressed from Safety Coordinator to Head of Maintenance.",
 			"Oversaw mechanical and electrical maintenance, CAD design, and PLC systems.",
 			"Implemented preventive schedules, supervised technical staff, and managed stock.",
+			"Wrote custom PLC software and built WordPress sites.",
 		],
 	},
 ];
