@@ -1,12 +1,12 @@
 <script lang="ts">
 	import "@fontsource-variable/archivo/wdth.css";
 	import "../app.css";
-	import { page } from "$app/state";
 	import type { Snippet } from "svelte";
 	import ThemeToggle from "#lib/components/ThemeToggle.svelte";
 	import ArrowIcon from "#lib/icons/ArrowIcon.svelte";
 	import CloseIcon from "#lib/icons/CloseIcon.svelte";
 	import MenuIcon from "#lib/icons/MenuIcon.svelte";
+	import { page } from "$app/state";
 
 	let { children }: { children: Snippet } = $props();
 
@@ -39,7 +39,7 @@
 
 <!-- The only title: a page-level one stays in the tab after client-side navigation away. -->
 <svelte:head>
-	<title>{page.url.pathname.startsWith("/cv") ? "Dru Connold – CV" : "Dru Connold: Full-Stack and AI Engineer"}</title>
+	<title>{page.route.id === "/cv" ? "Dru Connold – CV" : "Dru Connold: Full-Stack and AI Engineer"}</title>
 </svelte:head>
 
 <header class="fixed inset-x-0 top-0 z-40 border-b border-rule bg-paper text-ink print:hidden">
