@@ -21,13 +21,15 @@ export const projects: Project[] = [
 		title: "ResidencyWorks: AI Interview-Prep MVP",
 		cover:
 			"AI interview practice for medical residency candidates, built in one week with Next.js, Supabase, Stripe and the Claude API.",
-		overview: "ResidencyWorks wanted an interview-prep product for medical residency candidates in the US.",
+		overview:
+			"ResidencyWorks wanted an interview-prep product for medical residency candidates in the US.",
 		solution: [
 			"Built the MVP in one week as the only engineer.",
 			"Used the Claude API to generate interview drills and evaluate the answers, with OpenAI as backup.",
 			"Added payments and subscriptions with Stripe.",
 		],
-		impact: "The client rated the work 5.0 on Upwork and hired me for two more contracts.",
+		impact:
+			"The client rated the work 5.0 on Upwork and hired me for two more contracts.",
 		techStack: ["Next.js", "TypeScript", "Supabase", "Claude API", "Stripe"],
 		image: "/residencyworks.svg",
 		imageAlt: "Diagram of the interview drills: drill, answer, evaluation",
