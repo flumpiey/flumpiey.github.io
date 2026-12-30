@@ -68,7 +68,7 @@ export const languages: Row[] = [
 export const roles: Role[] = [
 	{
 		title: "Malva Dev: Founder and Lead Engineer",
-		meta: "June 2023 – Present | Johannesburg, South Africa",
+		meta: "June 2023 to Present | Johannesburg, South Africa",
 		duties: [
 			"Delivering full-stack development services for international and South African clients.",
 			"Built and maintained scalable platforms (Next.js, Django, Angular, Vendure).",
@@ -78,8 +78,8 @@ export const roles: Role[] = [
 		],
 	},
 	{
-		title: "SDF – Export Parts Manager",
-		meta: "April 2016 – May 2023 | Southern Africa",
+		title: "SDF: Export Parts Manager",
+		meta: "April 2016 to May 2023 | Southern Africa",
 		duties: [
 			"Managed spare parts distribution across Southern Africa, streamlining logistics and workflows.",
 			"Implemented digital systems for efficiency and accuracy.",
@@ -87,8 +87,8 @@ export const roles: Role[] = [
 		],
 	},
 	{
-		title: "ISIS-DIES – Maintenance Head / Engineering Assistant",
-		meta: "August 2010 – February 2016 | Johannesburg, South Africa",
+		title: "ISIS-DIES: Maintenance Head / Engineering Assistant",
+		meta: "August 2010 to February 2016 | Johannesburg, South Africa",
 		duties: [
 			"Progressed from Safety Coordinator to Head of Maintenance.",
 			"Oversaw mechanical and electrical maintenance, CAD design, and PLC systems.",
@@ -99,13 +99,13 @@ export const roles: Role[] = [
 ];
 
 export const education: Marked[] = [
-	["", "University of South Africa", " – Mechatronics Engineering (2012–2017)"],
-	["", "St. Peter’s College", " – Matric (2010)"],
+	["", "University of South Africa", ", Mechatronics Engineering (2012 to 2017)"],
+	["", "St. Peter’s College", ", Matric (2010)"],
 ];
 
 export const certifications: string[] = [
 	"Mechatronic Systems NQF Level 5 (Festo, 2015)",
-	"PLC – CoDeSys NQF Level 3 (Festo, 2015)",
+	"PLC: CoDeSys NQF Level 3 (Festo, 2015)",
 ];
 
 export const interests: Marked[] = [

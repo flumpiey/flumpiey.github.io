@@ -91,7 +91,7 @@ export const projects: Project[] = [
 		imageAlt: "Diagram of the Shopify sync: MySQL to Pub/Sub to Shopify",
 	},
 	{
-		title: "DANSA – Dive Insurance Membership Website",
+		title: "DANSA: Dive Insurance Membership Website",
 		cover:
 			"Membership platform for divers and families with automated Netcash payments, upgrades, and family coverage rules.",
 		overview:
@@ -111,7 +111,7 @@ export const projects: Project[] = [
 		image: "/Dansa.png",
 	},
 	{
-		title: "SmartBiii – Social Shopping & Collaboration Platform",
+		title: "SmartBiii: Social Shopping & Collaboration Platform",
 		cover:
 			"Social media-inspired shopping platform that lets users crowdsource deals, share lists, and plan shopping collaboratively.",
 		overview:
