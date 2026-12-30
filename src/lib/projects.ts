@@ -187,7 +187,7 @@ export const projects: Project[] = [
 		techStack: ["TypeScript", "Nx", "Orca plugin", "MIT licence"],
 		link: "https://github.com/flumpiey/nx-runner-for-orca",
 		linkLabel: "View on GitHub",
-		image: "/nx-runner-cover.png",
+		image: "/nx-runner-cover.webp",
 		imageAlt: "Nx Runner cover: Nx Targets in the Orca Sidebar",
 	},
 ];

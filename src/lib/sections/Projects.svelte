@@ -14,7 +14,7 @@
 		"/SmartBiii.png": [1825, 958],
 		"/manager-mcp-cover.png": [1376, 768],
 		"/log-viewer-cover.png": [1376, 768],
-		"/nx-runner-cover.png": [1600, 1000],
+		"/nx-runner-cover.webp": [1600, 1000],
 	};
 </script>
 
