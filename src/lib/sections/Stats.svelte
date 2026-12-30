@@ -1,7 +1,7 @@
 <script lang="ts">
 	const stats: { value: string; label: string }[] = [
 		{ value: "10+", label: "Years of experience" },
-		{ value: "6M+", label: "Products synced for Exclusive Books" },
+		{ value: "6M+", label: "Products synced for a major book retailer" },
 		{ value: "40+", label: "Stores covered by that automation" },
 	];
 </script>

@@ -8,7 +8,7 @@
 	// Intrinsic sizes of the files in static/, so the browser reserves space before load.
 	const imageSizes: Record<string, [number, number]> = {
 		"/EngagementFit.jpeg": [1694, 889],
-		"/ExclusiveBooks.png": [1825, 958],
+		"/book-retailer.svg": [1376, 768],
 		"/Dansa.png": [1825, 958],
 		"/SmartBiii.png": [1825, 958],
 		"/Finnpont.png": [1825, 958],

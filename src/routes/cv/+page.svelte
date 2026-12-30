@@ -37,7 +37,7 @@
 
 <div class="bg-surface py-6 sm:py-10 print:bg-transparent print:py-0">
 	<div class="cv-toolbar mx-auto flex flex-wrap gap-3 px-(--gutter) pb-6 print:hidden">
-		<a class="button-primary" href="/250000 Professional - Dru Connold - CV.pdf" download>
+		<a class="button-primary" href="/Dru-Connold-CV.pdf" download>
 			Download PDF
 			<DownloadIcon />
 		</a>

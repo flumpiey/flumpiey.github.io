@@ -27,7 +27,7 @@
 					View projects
 					<ArrowIcon />
 				</a>
-				<a href="/250000 Professional - Dru Connold - CV.pdf" download class="button-secondary">
+				<a href="/Dru-Connold-CV.pdf" download class="button-secondary">
 					Download CV
 					<DownloadIcon />
 				</a>
