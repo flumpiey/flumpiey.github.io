@@ -30,10 +30,6 @@
 	const bare = (url: string): string => url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
 </script>
 
-<svelte:head>
-	<title>Dru Connold – CV</title>
-</svelte:head>
-
 <div class="bg-surface py-6 sm:py-10 print:bg-transparent print:py-0">
 	<div class="cv-toolbar mx-auto flex flex-wrap gap-3 px-(--gutter) pb-6 print:hidden">
 		<a class="button-primary" href="/Dru-Connold-CV.pdf" download>
@@ -51,7 +47,7 @@
 					<span class="block">Dru</span>
 					<span class="block"><span class="inline-block bg-mark px-[0.04em]">Connold.</span></span>
 				</h1>
-				<p class="type-ui mt-4">Full-Stack Developer & Founder of Malva Dev</p>
+				<p class="type-ui mt-4">Full-Stack and AI Engineer & Founder of Malva Dev</p>
 				<p class="type-ui mt-1 text-ink-muted">Johannesburg, South Africa</p>
 			</div>
 			<address class="bg-red-solid p-4 text-sm leading-relaxed text-on-red not-italic">
