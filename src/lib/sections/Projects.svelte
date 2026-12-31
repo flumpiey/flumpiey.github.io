@@ -13,6 +13,8 @@
 		"/Dansa.png": [1825, 958],
 		"/SmartBiii.png": [1825, 958],
 		"/manager-mcp-cover.png": [1376, 768],
+		"/log-viewer-cover.png": [1376, 768],
+		"/nx-runner-cover.webp": [1600, 1000],
 	};
 </script>
 
@@ -21,7 +23,7 @@
 	<ul class="mt-10 grid gap-px border-y border-rule bg-rule sm:grid-cols-2 lg:grid-cols-12 md:mt-14">
 		{#each projects as p, i (p.title)}
 			{@const lead = i < 2}
-			<li class="group flex flex-col bg-paper {lead ? 'sm:col-span-2 lg:col-span-6' : 'lg:col-span-6 xl:col-span-3'}">
+			<li class="group flex flex-col bg-paper {lead ? 'sm:col-span-2 lg:col-span-6' : 'lg:col-span-6 xl:col-span-4'}">
 				{#if p.image}
 					<img
 						src={p.image}

@@ -99,7 +99,11 @@ export const roles: Role[] = [
 ];
 
 export const education: Marked[] = [
-	["", "University of South Africa", ", Mechatronics Engineering (2012 to 2017)"],
+	[
+		"",
+		"University of South Africa",
+		", Mechatronics Engineering (2012 to 2017)",
+	],
 	["", "St. Peter’s College", ", Matric (2010)"],
 ];
 
